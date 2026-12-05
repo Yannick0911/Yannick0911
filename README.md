@@ -1,128 +1,71 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Yannick Sica — Full-Stack Engineer, AI-Native Solo Builder & Creative Developer" src="./assets/banner-dark.svg" width="100%" />
-  </picture>
-</div>
+<p align="center">
+  <img src="./assets/banner.jpg" alt="Yannick Sica — Full-Stack Engineer, AI-Native Systems & Creative 3D Web" width="100%" />
+</p>
 
-<br />
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/sicayannick/">
-    <img src="https://img.shields.io/badge/LinkedIn-Yannick_Sica-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:sicayannick@gmail.com">
-    <img src="https://img.shields.io/badge/Email-sicayannick%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://yannick0911.github.io">
-    <img src="https://img.shields.io/badge/Live_Flagship-Preview-059669?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Preview" />
-  </a>
-  <img src="https://img.shields.io/badge/Status-Open_to_Freelance_%26_Remote-10B981?style=for-the-badge" alt="Status" />
-</div>
-
-<br />
+<p align="center">
+  <a href="https://www.linkedin.com/in/sicayannick/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:sicayannick@gmail.com"><strong>sicayannick@gmail.com</strong></a> &nbsp;·&nbsp;
+  <a href="https://yannick0911.github.io"><strong>Live Showcase</strong></a> &nbsp;·&nbsp;
+  Abidjan, Côte d’Ivoire (UTC+0) &nbsp;·&nbsp; Open to Freelance &amp; Remote
+</p>
 
 ---
 
-### `// ABOUT`
+### About
 
-I’m **Yannick Sica** — an independent **Full-Stack Engineer, AI-Native Solo Builder, and Creative Developer** based in **Abidjan, Côte d’Ivoire**.
+I’m **Yannick Sica** — an independent **Full-Stack Engineer, AI-Native Solo Builder, and Creative Developer**.
 
-Trained in **Mathematics & Physics (CPGE MPSI — La Prépa des INP)** and **Computer Engineering (Polytech Grenoble)**, with early industry experience in **Big Data & SI Architecture (Apache NiFi / MongoDB / IoT)** at **CIE/SODECI (GS2E, Eranove Group)**, I now design and ship **100% software systems** from first commit to production — combining strict engineering discipline (**TDD, OWASP Top 10, Gitleaks**) with modern **AI-agentic workflows** (*Claude Code, Gemini, n8n*) and **high-craft 3D/WebGL frontend design**.
+Trained in **Mathematics & Physics (CPGE MPSI — La Prépa des INP)** and **Computer Engineering (Polytech Grenoble)**, with early experience in **Big Data & SI Architecture (Apache NiFi, MongoDB, IoT)** at **CIE/SODECI (GS2E, Eranove Group)**, I design and ship **100% software systems** from first commit to production — combining deterministic backend engineering (**FastAPI, PostgreSQL, Redis, TDD, OWASP**) with **AI-agentic workflows** (*Claude Code, Gemini, n8n*) and **high-craft 3D/WebGL interfaces**.
 
-> **Build-in-Public Philosophy:** *Deterministic code where precision matters. AI agents where leverage multiplies. Zero-slop interfaces where craft converts.*
-
----
-
-### `// ENGINEERING PILLARS`
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>01 · Production SaaS &amp; Async APIs</h4>
-      <sub>Python · FastAPI · SQLAlchemy 2.0 · PostgreSQL · pgvector · Redis/ARQ · Next.js</sub>
-      <br /><br />
-      Designing vertical SaaS platforms with strict separation between deterministic business logic and AI augmentation, backed by automated test suites and load testing.
-    </td>
-    <td width="50%" valign="top">
-      <h4>02 · AI-Native Engineering &amp; Automation</h4>
-      <sub>Claude Code · Gemini Vision · n8n · Playwright · OWASP · Gitleaks</sub>
-      <br /><br />
-      Building hardened rule harnesses, multimodal WhatsApp agents, headless design-system extractors, and reproducible two-phase automated build pipelines.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>03 · Creative Engineering &amp; 3D WebGL</h4>
-      <sub>Next.js 16 · Three.js / React Three Fiber · GSAP ScrollTrigger · Lenis · Remotion</sub>
-      <br /><br />
-      Crafting Awwwards-grade digital flagships with interactive 3D scenes, custom GLSL shaders, sub-second LCP performance, and programmatic 60 FPS video pipelines.
-    </td>
-    <td width="50%" valign="top">
-      <h4>04 · West African Digital Infrastructure</h4>
-      <sub>Mobile Money (Wave · Orange · MTN · Djamo) · WhatsApp Cloud · ARTCI / GDPR</sub>
-      <br /><br />
-      Turning real-world <em>"paper notebook + WhatsApp"</em> bottlenecks into lean, high-margin, 100% software micro-SaaS products built for mobile-first emerging markets.
-    </td>
-  </tr>
-</table>
+> *Deterministic code where precision matters. AI agents where leverage multiplies. Restraint and craft where interfaces convert.*
 
 ---
 
-### `// SELECTED SHIPPED SYSTEMS`
+### SaaS Platforms, APIs & Engineering Kits
 
-#### SaaS Platforms, APIs & Engineering Kits
-
-| Project | What It Does | Core Stack | Engineering Proof |
+| System | Problem Solved | Core Stack | Engineering Proof |
 | :--- | :--- | :--- | :--- |
-| **[`avanza`](https://github.com/Yannick0911/avanza)** | Financial intelligence SaaS for the **BRVM / UEMOA** market: deterministic quant engine + grounded document RAG | `FastAPI` `PostgreSQL` `pgvector` `PyMuPDF` `Next.js` | 127 commits · Zero-LLM quant core |
-| **[`soutrafood`](https://github.com/Yannick0911/soutrafood)** | Two-sided **anti-food-waste marketplace** (B2B partner dashboard + B2C consumer app) | `FastAPI` `SQLAlchemy 2.0` `JWT` `React` `Tailwind` | **111 pytest tests** + Locust load suite |
-| **[`chapevent`](https://github.com/Yannick0911/chapevent)** | Mobile-first **flash ticketing & event crowdfunding PWA** with instant QR generation & camera check-in | `Next.js` `GSAP` `qrcode.react` `Python` | 125 commits · Zero-hardware scanner |
-| **[`smartstream-api`](https://github.com/Yannick0911/smartstream-api)** | Async **B2B video analysis API** detecting intro/outro skip markers via webhooks & quota billing | `FastAPI` `Redis` `ARQ` `FFmpeg` `OpenCV` `Chromaprint` | Async worker pipeline + security audit |
-| **[`liveflow-ai`](https://github.com/Yannick0911/liveflow-ai)** | Multimodal **WhatsApp commerce agent** turning customer photos & messages into structured orders | `n8n` `Gemini Vision` `WhatsApp Cloud` `Supabase` | Versioned workflows + RLS migrations |
-| **[`saas-starter-kit`](https://github.com/Yannick0911/saas-starter-kit)** | Hardened v2 **AI-native SaaS foundation**: OWASP Top 10:2025, ARTCI/GDPR, Playwright extractor & build pipeline | `Next.js 16` `Playwright` `OWASP` `Gitleaks` `Bash` | 83 commits · Powers all new builds |
-| **[`motion-studio`](https://github.com/Yannick0911/motion-studio)** | Programmatic **9:16 60 FPS vertical video studio** for product showcases & motion graphics | `Remotion` `React` `TypeScript` `Tailwind v4` | Code-driven deterministic MP4 renders |
-
-#### Creative Engineering & 3D WebGL Flagships *(Independent Redesign Concepts)*
-
-| Concept Showcase | Creative & Technical Signature | Stack | Verification |
-| :--- | :--- | :--- | :--- |
-| **[`koffi-diabate-architectes`](https://github.com/Yannick0911/koffi-diabate-architectes)** | 6-chapter interactive **3D WebGL architectural traversal** | `Next.js 16` `Three.js` `R3F` `GSAP 3.15` `Lenis` | **90/90 Vitest tests** |
-| **[`texas-grillz`](https://github.com/Yannick0911/texas-grillz)** | **3D GLB culinary flagship** & ember/smoke scroll choreography | `Next.js 16` `R3F` `Three.js` `GSAP` | **82/82 automated tests** |
-| **[`la-maison-d-akoula`](https://github.com/Yannick0911/la-maison-d-akoula)** | 5-star eco-artistic palace flagship + cinematic `/lab` gallery | `Next.js` `Three.js` `GSAP` `Lenis` | **35/35 tests · LCP 0.65s** |
-| **[`la-villa-alfira-poc`](https://github.com/Yannick0911/la-villa-alfira-poc)** | Custom **WebGL liquid distortion shader** hospitality showcase | `Next.js` `R3F` `GLSL` `GSAP` `Zustand` | Production QA verified |
-| **[`Yannick0911.github.io`](https://github.com/Yannick0911/Yannick0911.github.io)** | Haute Couture 3D sartorial flagship (RELAXX) · **[Live Preview](https://yannick0911.github.io)** | `Next.js` `R3F` `Three.js` `GSAP` `Lenis` | Deployed on GitHub Pages |
+| **[`avanza`](https://github.com/Yannick0911/avanza)** | Financial intelligence SaaS for **BRVM / UEMOA**: deterministic quant engine + grounded document RAG | `FastAPI` · `PostgreSQL` · `pgvector` · `PyMuPDF` · `Next.js` | 127 commits · Zero-LLM quant core |
+| **[`soutrafood`](https://github.com/Yannick0911/soutrafood)** | Two-sided **anti-food-waste marketplace** (B2B partner dashboard + B2C consumer web app) | `FastAPI` · `SQLAlchemy 2.0` · `JWT` · `React` · `Tailwind` | **111 pytest tests** + Locust load suite |
+| **[`chapevent`](https://github.com/Yannick0911/chapevent)** | Mobile-first **flash ticketing & crowdfunding PWA** with instant QR generation & camera check-in | `Next.js` · `GSAP` · `qrcode.react` · `Python` | 125 commits · Zero-hardware scanner |
+| **[`smartstream-api`](https://github.com/Yannick0911/smartstream-api)** | Async **B2B video analysis API** detecting intro/outro skip markers via webhooks & quota billing | `FastAPI` · `Redis` · `ARQ` · `FFmpeg` · `OpenCV` · `Chromaprint` | Async worker pipeline + security audit |
+| **[`liveflow-ai`](https://github.com/Yannick0911/liveflow-ai)** | Multimodal **WhatsApp commerce agent** turning customer photos & messages into structured orders | `n8n` · `Gemini Vision` · `WhatsApp Cloud` · `Supabase` | Versioned workflows + RLS migrations |
+| **[`saas-starter-kit`](https://github.com/Yannick0911/saas-starter-kit)** | Hardened v2 **AI-native SaaS foundation**: OWASP Top 10:2025, ARTCI/GDPR, Playwright extractor | `Next.js 16` · `Playwright` · `OWASP` · `Gitleaks` · `Bash` | 83 commits · Powers all new builds |
+| **[`motion-studio`](https://github.com/Yannick0911/motion-studio)** | Programmatic **9:16 60 FPS vertical video studio** for product showcases & motion graphics | `Remotion` · `React` · `TypeScript` · `Tailwind v4` | Deterministic code-driven MP4 renders |
 
 ---
 
-### `// TECHNICAL TOOLKIT`
+### Live Deployed Flagships & Creative Engineering *(Vercel & GitHub Pages)*
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,nextjs,react,astro,tailwind,threejs,fastapi,postgres,redis,supabase,docker,linux,git,githubactions&perline=8" alt="Tech Stack" />
-</div>
+> Independent creative-engineering concepts and flagship redesigns — click **Live ↗** to test each deployed build directly in your browser.
 
----
-
-### `// GITHUB TELEMETRY`
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yannick0911&bg_color=090B0F&color=9CA3AF&line=10B981&point=38BDF8&area=true&area_color=10B981&hide_border=true&custom_title=Contribution%20Activity" alt="Yannick's Contribution Graph" />
-</div>
-
-<br />
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Yannick0911&show_icons=true&hide_border=true&bg_color=090B0F&title_color=10B981&icon_color=38BDF8&text_color=E5E7EB" alt="Yannick's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yannick0911&layout=compact&hide_border=true&bg_color=090B0F&title_color=10B981&text_color=E5E7EB" alt="Top Languages" />
-</div>
+| Project | Signature Craft | Stack | Live Deployment | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| **Koffi & Diabaté Architectes** | 6-chapter interactive **3D WebGL architectural traversal** · *90/90 Vitest* | `Next.js 16` · `R3F` · `Three.js` · `GSAP` | **[Live ↗](https://koffi-diabate-poc.vercel.app)** | [`repo`](https://github.com/Yannick0911/koffi-diabate-architectes) |
+| **Texas Grillz** | **3D GLB culinary flagship** & ember scenography · *82/82 tests* | `Next.js 16` · `R3F` · `Three.js` · `GSAP` | **[Live ↗](https://texas-grillz-abj-poc.vercel.app)** | [`repo`](https://github.com/Yannick0911/texas-grillz) |
+| **La Maison d’Akoula** | 5-star eco-artistic palace + `/lab` gallery · *LCP 0.65s · 35/35 tests* | `Next.js` · `Three.js` · `GSAP` · `Lenis` | **[Live ↗](https://maison-akoula-poc.vercel.app)** | [`repo`](https://github.com/Yannick0911/la-maison-d-akoula) |
+| **La Villa Alfira** | Custom **WebGL liquid distortion shader** hospitality concept | `Next.js` · `R3F` · `GLSL` · `Zustand` | **[Live ↗](https://la-villa-alfira-poc.vercel.app)** | [`repo`](https://github.com/Yannick0911/la-villa-alfira-poc) |
+| **RELAXX Clothing** | Haute Couture interactive 3D sartorial flagship | `Next.js` · `R3F` · `Three.js` · `GSAP` | **[Live ↗](https://yannick0911.github.io)** | [`repo`](https://github.com/Yannick0911/Yannick0911.github.io) |
+| **Nanawax Editorial** | Contemporary African fashion + **CSS 3D cylindrical gallery** · *19/19 tests* | `Next.js` · `GSAP` · `Lenis` · `Radix UI` | **[Live ↗](https://nanawax-abj-poc.vercel.app)** | *publishing* |
+| **Maison Michèle Yakice** | Ivorian heritage haute couture editorial flagship | `Next.js 16` · `Tailwind v4` · `GSAP` | **[Live ↗](https://maison-michele-yakice-poc.vercel.app)** | *publishing* |
+| **PELEBE** | Obsidian editorial menswear & bespoke tailoring flagship | `Next.js 16` · `Tailwind v4` · `GSAP` | **[Live ↗](https://pelebe-abj-poc.vercel.app)** | *publishing* |
+| **R-Store Babi** | Multi-boutique urban streetwear storefront | `Next.js 16` · `Tailwind v4` · `GSAP` | **[Live ↗](https://r-store-babi-poc.vercel.app)** | *publishing* |
+| **Food by Lily Bright** | Nocturnal gourmet mobile-first dining showcase | `Next.js 16` · `Tailwind v4` · `GSAP` | **[Live ↗](https://food-by-lily-bright-poc.vercel.app)** | *publishing* |
+| **NK Clothing** | Minimalist architectural fashion storefront | `Next.js 16` · `Tailwind v4` · `GSAP` | **[Live ↗](https://nk-clothing-abj-poc.vercel.app)** | *publishing* |
+| **Atmosphère** | Single-page inertial smooth-scroll culinary showcase | `React` · `Vite` · `GSAP` · `Lenis` | **[Live ↗](https://atmospherelp-demo.vercel.app)** | *publishing* |
 
 ---
 
-### `// WORK WITH ME`
+### Core Stack & Principles
 
-Available for **Freelance Engineering**, **SaaS Architecture & MVP Builds**, **AI-Agent Automation Pipelines**, and **High-Craft Next.js / 3D Web Flagships** — remotely worldwide or in Abidjan.
+- **Backend & Data:** Python, FastAPI, SQLAlchemy 2.0, PostgreSQL (`pgvector`), Redis / ARQ, Supabase, Apache NiFi, MongoDB
+- **Frontend & Motion:** TypeScript, Next.js (App Router), React, Astro, Tailwind CSS, Three.js / React Three Fiber, GSAP, Lenis, Remotion
+- **AI & Automation:** Claude Code, Gemini Vision, n8n (Docker), Playwright headless pipelines, OWASP Top 10 & Gitleaks guardrails
+- **Delivery Standards:** Strict TDD, automated Playwright & Vitest QA, 100% software architectures, West African Mobile Money & WhatsApp flows
 
-- **LinkedIn:** [linkedin.com/in/sicayannick](https://www.linkedin.com/in/sicayannick/)
-- **Email:** [sicayannick@gmail.com](mailto:sicayannick@gmail.com)
-- **Location:** Abidjan, Côte d’Ivoire (UTC+0)
+---
+
+<p align="center">
+  <img height="158" src="https://github-readme-stats.vercel.app/api?username=Yannick0911&show_icons=true&hide_border=true&bg_color=0B0B0C&title_color=C6B497&icon_color=C6B497&text_color=E5E5E5" alt="GitHub Stats" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yannick0911&layout=compact&hide_border=true&bg_color=0B0B0C&title_color=C6B497&text_color=E5E5E5" alt="Top Languages" />
+</p>
