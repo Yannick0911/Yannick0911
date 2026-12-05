@@ -91,9 +91,8 @@ Trained in **Mathematics & Physics (CPGE MPSI — La Prépa des INP)** and **Com
 | **[`koffi-diabate-architectes`](https://github.com/Yannick0911/koffi-diabate-architectes)** | 6-chapter interactive **3D WebGL architectural traversal** | `Next.js 16` `Three.js` `R3F` `GSAP 3.15` `Lenis` | **90/90 Vitest tests** |
 | **[`texas-grillz`](https://github.com/Yannick0911/texas-grillz)** | **3D GLB culinary flagship** & ember/smoke scroll choreography | `Next.js 16` `R3F` `Three.js` `GSAP` | **82/82 automated tests** |
 | **[`la-maison-d-akoula`](https://github.com/Yannick0911/la-maison-d-akoula)** | 5-star eco-artistic palace flagship + cinematic `/lab` gallery | `Next.js` `Three.js` `GSAP` `Lenis` | **35/35 tests · LCP 0.65s** |
-| **[`yisha-studio`](https://github.com/Yannick0911/yisha-studio)** | Photography monograph + **Three.js 3D Canon 400mm L preloader** | `Next.js 16` `Three.js` `GSAP` `Playwright` | **14 Vitest + 2 E2E tests** |
 | **[`la-villa-alfira-poc`](https://github.com/Yannick0911/la-villa-alfira-poc)** | Custom **WebGL liquid distortion shader** hospitality showcase | `Next.js` `R3F` `GLSL` `GSAP` `Zustand` | Production QA verified |
-| **[`relaxx-clothing`](https://github.com/Yannick0911/relaxx-clothing)** | Haute Couture 3D sartorial flagship · **[Live Preview](https://yannick0911.github.io)** | `Next.js` `R3F` `Three.js` `GSAP` `Lenis` | Deployed on GitHub Pages |
+| **[`Yannick0911.github.io`](https://github.com/Yannick0911/Yannick0911.github.io)** | Haute Couture 3D sartorial flagship (RELAXX) · **[Live Preview](https://yannick0911.github.io)** | `Next.js` `R3F` `Three.js` `GSAP` `Lenis` | Deployed on GitHub Pages |
 
 ---
 
