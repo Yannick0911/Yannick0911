@@ -35,11 +35,11 @@ Trained in **Mathematics & Physics (CPGE MPSI | La Prépa des INP)** and **Compu
 
 ---
 
-### Live Deployed Flagships & Creative Engineering *(Vercel & GitHub Pages)*
+### Personal Demos & Proofs of Concept *(Vercel & GitHub Pages)*
 
-> Independent creative-engineering concepts and flagship redesigns | click **Live ↗** to test each deployed build directly in your browser.
+> **Self-initiated personal projects, design demos and proofs of concept (POC).** Not client work and not affiliated with the brands named: they are unsolicited concept redesigns I build to push creative engineering (3D/WebGL, motion, performance). Click **Live ↗** to test each build.
 
-| Project | Signature Craft | Stack | Live Deployment | Source |
+| Demo / POC | Signature Craft | Stack | Live Deployment | Source |
 | :--- | :--- | :--- | :--- | :--- |
 | **Koffi & Diabaté Architectes** | 6-chapter interactive **3D WebGL architectural traversal** · *90/90 Vitest* | `Next.js 16` · `R3F` · `Three.js` · `GSAP` | **[Live ↗](https://koffi-diabate-poc.vercel.app)** | [`repo`](https://github.com/Yannick0911/koffi-diabate-architectes) |
 | **Texas Grillz** | **3D GLB culinary flagship** & ember scenography · *82/82 tests* | `Next.js 16` · `R3F` · `Three.js` · `GSAP` | **[Live ↗](https://texas-grillz-abj-poc.vercel.app)** | [`repo`](https://github.com/Yannick0911/texas-grillz) |
