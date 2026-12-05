@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Yannick Sica — Full-Stack Engineer, AI-Native Systems & Creative 3D Web" width="100%" />
+  <img src="./assets/banner.jpg" alt="Yannick Sica | Full-Stack Engineer, AI-Native Systems & Creative 3D Web" width="100%" />
 </p>
 
 <p align="center">
@@ -13,9 +13,9 @@
 
 ### About
 
-I’m **Yannick Sica** — an independent **Full-Stack Engineer, AI-Native Solo Builder, and Creative Developer**.
+I’m **Yannick Sica** | an independent **Full-Stack Engineer, AI-Native Solo Builder, and Creative Developer**.
 
-Trained in **Mathematics & Physics (CPGE MPSI — La Prépa des INP)** and **Computer Engineering (Polytech Grenoble)**, with early experience in **Big Data & SI Architecture (Apache NiFi, MongoDB, IoT)** at **CIE/SODECI (GS2E, Eranove Group)**, I design and ship **100% software systems** from first commit to production — combining deterministic backend engineering (**FastAPI, PostgreSQL, Redis, TDD, OWASP**) with **AI-agentic workflows** (*Claude Code, Gemini, n8n*) and **high-craft 3D/WebGL interfaces**.
+Trained in **Mathematics & Physics (CPGE MPSI | La Prépa des INP)** and **Computer Engineering (Polytech Grenoble)**, with early experience in **Big Data & SI Architecture (Apache NiFi, MongoDB, IoT)** at **CIE/SODECI (GS2E, Eranove Group)**, I design and ship **100% software systems** from first commit to production | combining deterministic backend engineering (**FastAPI, PostgreSQL, Redis, TDD, OWASP**) with **AI-agentic workflows** (*Claude Code, Gemini, n8n*) and **high-craft 3D/WebGL interfaces**.
 
 > *Deterministic code where precision matters. AI agents where leverage multiplies. Restraint and craft where interfaces convert.*
 
@@ -37,7 +37,7 @@ Trained in **Mathematics & Physics (CPGE MPSI — La Prépa des INP)** and **Com
 
 ### Live Deployed Flagships & Creative Engineering *(Vercel & GitHub Pages)*
 
-> Independent creative-engineering concepts and flagship redesigns — click **Live ↗** to test each deployed build directly in your browser.
+> Independent creative-engineering concepts and flagship redesigns | click **Live ↗** to test each deployed build directly in your browser.
 
 | Project | Signature Craft | Stack | Live Deployment | Source |
 | :--- | :--- | :--- | :--- | :--- |
